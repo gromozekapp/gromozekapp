@@ -21,7 +21,8 @@ Previously: B2B SaaS (Max and Leo), Rabotyaga HR platform (Prosto studio).
 
 ## Stack
 
-`Swift` · `SwiftUI` · `UIKit` · `SwiftData` · `Combine` · `Cloudflare Workers` · `WidgetKit` · `SPM`
+`Swift` · `SwiftUI` · `UIKit` · `SwiftData` · `Combine` · `Cloudflare Workers` · `WidgetKit` · `SPM`· `CI/CD` · `Fastline`
+
 
 ## Links
 
